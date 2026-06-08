@@ -1,0 +1,66 @@
+.landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #e0e0e0;
+}
+
+.landing-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.landing-header h1 {
+  font-size: 2.5rem;
+  margin: 0 0 0.5rem;
+  color: #ffffff;
+}
+
+.landing-header p {
+  font-size: 1.1rem;
+  color: #a0b4c8;
+  margin: 0;
+}
+
+.landing-main {
+  width: 100%;
+  max-width: 600px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.toolbar button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #e94560;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.3);
+}
+
+.toolbar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(233, 69, 96, 0.5);
+}
+
+.toolbar button:active {
+  transform: translateY(0);
+}
+
+.toolbar button:focus-visible {
+  outline: 2px solid #e94560;
+  outline-offset: 3px;
+}
